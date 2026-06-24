@@ -1,0 +1,3 @@
+pytumblr2==0.2.4
+openai
+python-dotenv==1.0.1

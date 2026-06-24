@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Logs and runtime state
+*.log
+post_history.json
+schedule_state.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
